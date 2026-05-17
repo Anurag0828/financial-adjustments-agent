@@ -1,0 +1,13 @@
+# Environments & Secrets
+.env
+venv/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db

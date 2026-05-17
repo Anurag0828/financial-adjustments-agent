@@ -1,0 +1,95 @@
+[
+  {
+    "entry_id": "JE-002",
+    "status": "REJECTED",
+    "timestamp": "2026-05-17T14:16:48.780982",
+    "python_errors": [
+      {
+        "rule": "BALANCE_CHECK",
+        "detail": "Debits ($28,500.00) != Credits ($25,000.00). Off by $3,500.00."
+      }
+    ],
+    "original_entry": {
+      "id": "JE-002",
+      "description": "Reclassify marketing spend wrongly booked to T&E",
+      "date": "2024-12-28",
+      "source": "Controller note 2024-12-28",
+      "lines": [
+        {
+          "account": "6300",
+          "debit": 28500.0,
+          "credit": 0.0,
+          "memo": "Move from T&E"
+        },
+        {
+          "account": "6310",
+          "debit": 0.0,
+          "credit": 25000.0,
+          "memo": "Reverse from T&E"
+        }
+      ]
+    }
+  },
+  {
+    "entry_id": "JE-005",
+    "status": "REJECTED",
+    "timestamp": "2026-05-17T14:16:48.780982",
+    "python_errors": [
+      {
+        "rule": "ACCOUNT_NOT_FOUND",
+        "detail": "Account '6315' does not exist in the Chart of Accounts."
+      }
+    ],
+    "original_entry": {
+      "id": "JE-005",
+      "description": "Reclass conference travel from old code",
+      "date": "2024-12-15",
+      "source": "AP team",
+      "lines": [
+        {
+          "account": "6315",
+          "debit": 18500.0,
+          "credit": 0.0,
+          "memo": "Conf travel"
+        },
+        {
+          "account": "6310",
+          "debit": 0.0,
+          "credit": 18500.0,
+          "memo": "Out of T&E"
+        }
+      ]
+    }
+  },
+  {
+    "entry_id": "JE-008",
+    "status": "REJECTED",
+    "timestamp": "2026-05-17T14:16:48.781988",
+    "python_errors": [
+      {
+        "rule": "SELF_CANCELLING_ENTRY",
+        "detail": "Account '2170' (Intercompany Payable) is both debited and credited for the same net amount. This entry has no economic effect \u2014 possible circular intercompany entry."
+      }
+    ],
+    "original_entry": {
+      "id": "JE-008",
+      "description": "Intercompany settlement \u2014 UK sub",
+      "date": "2024-12-30",
+      "source": "IC reconciliation",
+      "lines": [
+        {
+          "account": "2170",
+          "debit": 320000.0,
+          "credit": 0.0,
+          "memo": "IC payable down"
+        },
+        {
+          "account": "2170",
+          "debit": 0.0,
+          "credit": 320000.0,
+          "memo": "IC payable up"
+        }
+      ]
+    }
+  }
+]

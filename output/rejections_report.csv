@@ -1,0 +1,4 @@
+Entry ID,Description,Error Rule,Error Detail,Timestamp
+JE-002,Reclassify marketing spend wrongly booked to T&E,BALANCE_CHECK,"Debits ($28,500.00) != Credits ($25,000.00). Off by $3,500.00.",2026-05-17T14:16:48.780982
+JE-005,Reclass conference travel from old code,ACCOUNT_NOT_FOUND,Account '6315' does not exist in the Chart of Accounts.,2026-05-17T14:16:48.780982
+JE-008,Intercompany settlement — UK sub,SELF_CANCELLING_ENTRY,Account '2170' (Intercompany Payable) is both debited and credited for the same net amount. This entry has no economic effect — possible circular intercompany entry.,2026-05-17T14:16:48.781988
